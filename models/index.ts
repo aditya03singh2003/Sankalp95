@@ -1,0 +1,15 @@
+// Centralized model exports for cleaner imports
+// Usage: import { User, Student, Teacher, Class } from '@/models'
+
+export { default as User } from './User'
+export { default as Student } from './Student'
+export { default as Teacher } from './Teacher'
+export { default as Class } from './Class'
+export { default as StudentAttendance } from './StudentAttendance'
+export { default as TeacherAttendance } from './TeacherAttendance'
+export { default as Payment } from './Payment'
+export { default as Schedule } from './Schedule'
+export { default as Exam } from './Exam'
+export { default as Event } from './Event'
+export { default as Marks } from './Marks'
+export { default as Feedback } from './Feedback'
